@@ -1,6 +1,6 @@
 # Welcome to the AirBnB-Clone wiki!
 
-## 
+[## API Documentation](https://github.com/WhirlyFan/AirBnB-Clone/wiki/API-Documentation)
 API routes used to interact with the database
 
 ## Database Schema
