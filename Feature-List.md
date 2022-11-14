@@ -1,1 +1,3 @@
-placeholder
+## Features
+Spots
+Reviews
