@@ -1,3 +1,2 @@
 ## Features
-Spots
-Reviews
+Spots, Reviews
