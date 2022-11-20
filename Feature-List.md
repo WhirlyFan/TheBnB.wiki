@@ -1,4 +1,3 @@
-# Features
 ## Spots
 Complete create, read, update, and delete (CRUD) features for all the spot listings on the page.
 ## Reviews
